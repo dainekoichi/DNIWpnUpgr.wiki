@@ -46,3 +46,35 @@ Below are reference values for the increase of each equipment.
 | Armor Defense (Flat)       | 0.5    | 0.7    |
 | Armor Defense (Percent)    | 3%     | 4%     |
 
+## Energizing
+Energy Runes, when inserted in the yellow slot of the upgrade interface, will allow you to further push the upgrades of your equipment which are **at least +10**. 
+
+Do note that Energizing requires a full stack of 50 Energy Runes.
+
+Once an item is Energized, it's percentage bonus will gain a multiplicative bonus.
+* **Normal**: 40%
+* **Expert**: 60%
+
+For example:
+* A weapon is currently **+10** and gets Energized.
+* The new percent damage increase in a normal world will be ((2.5 * 10) * 1.4) = 35% increase instead of the normal 25%.
+
+## Limit Breaking
+Jewels of Magnificence, when inserted in the yellow slot of the upgrade interface, will you to increase the upgrade cap of your equipment.
+
+Each Limit Break will increase your upgrade cap by 5, up to 3 times.
+
+With Max Limit Break, your equipment can be upgraded up to +25!
+
+## EX Upgrading
+EX Upgrading is the final upgrade mechanic, **only applicable to weapons.**
+
+Bosses will have a very low chance of dropping a Dull EX Stone. Craft this into a usable EX Stone to be able to EX Upgrade your weapon.
+
+However, EX Upgrade requires the following:
+* Max Limit Break
+* Max Rank
+* Energized
+
+Once an EX item has been upgraded, it will have **EX** in the end of its name instead of **+n**. Any tooltip indicators for limit breaks and energize will not show up anymore. It will also gain a significant amount of damage.
+
