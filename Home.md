@@ -2,6 +2,7 @@
 This place will serve as a guide on how to get around with the mod.
 
 ## Mod Guides
+* [Items and Drop Mechanics](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Items-and-Drop-Mechanics)
 * [Upgrade Mechanics](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics)
   * [Upgrade Basics](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#upgrade-basics)
   * [Upgrade Success Rates Calculation and Failures](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#upgrade-success-rates-calculation-and-failures)
