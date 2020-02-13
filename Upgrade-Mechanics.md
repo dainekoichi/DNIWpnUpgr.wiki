@@ -1,3 +1,4 @@
+## Upgrade Basics
 To start upgrading your equipment, you will need the following:
 * Magnificite (crafted from Jewel of Magnification)
 * Reliquary Manibus
@@ -23,7 +24,7 @@ With this, you can now proceed with the upgrade.
 ![](https://i.imgur.com/TKlF5Ck.png)
 
 
-# Upgrade Success Rates Calculation and Failures
+## Upgrade Success Rates Calculation and Failures
 Success rate by default is always **100%**.
 
 However, attempting to upgrade to +6 or higher, the success rate gets lowered by a small amount.
@@ -34,7 +35,7 @@ To increase success rates, you can do the following:
 * Use higher tier Magnificite. These provide a fixed increase for each rarity level the Magnificite is higher than the equipment.
 * Use Catalysts.
 
-# Upgrade Values and Scaling
+## Upgrade Values and Scaling
 Weapons get increase damage and speed, while armors get increased defense. Note that there is a different scaling between Normal and Expert worlds.
 Below are reference values for the increase of each equipment.
 | Bonus                      | Normal | Expert |
@@ -44,3 +45,4 @@ Below are reference values for the increase of each equipment.
 | Weapon Speed (caps at +10) | 1.5%   | 2%     |
 | Armor Defense (Flat)       | 0.5    | 0.7    |
 | Armor Defense (Percent)    | 3%     | 4%     |
+
