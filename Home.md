@@ -1,9 +1,14 @@
-# Welcome to the DNI Weapon Upgrade wiki!
-This place will serve as a guide on how to get around with the mod.
+# Welcome to the DNI Equipment Upgrade wiki!
+This place will serve as information about what the mod is and what it does.
 
 ## Mod Information
 * Current Version: 1.6.0.1
 * [Changelog](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Changelog)
+
+## What is the DNI Equipment Upgrade mod?
+This mod allows you to upgrade your equipment using mod-exclusive items.
+
+Upgraded weapons can deal more damage and are faster to use, while upgraded armors can provide more defense!
 
 ## Mod Guides
 * [Items and Drop Mechanics](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Items-and-Drop-Mechanics)
