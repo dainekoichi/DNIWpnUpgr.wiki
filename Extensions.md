@@ -16,7 +16,7 @@ To open the Extension interface, hold your toggle button (LeftAlt by default) th
 
 * **Green Slot**: Equipment
 * **Yellow Slot**: Extensite
-* **Red Slot**: Occludite
+* **Red Slot**: [Occludite](#occludites-and-extension-locking)
 
 Put in your Equipment and Extensite, and hit the button on the right to apply your options.
 
