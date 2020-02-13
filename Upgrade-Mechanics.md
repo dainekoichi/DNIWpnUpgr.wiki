@@ -7,9 +7,9 @@ Once you have these, hold the Manibus in your hotbar, and right click on the anv
 An interface below your inventory will appear:
 
 ![](https://i.imgur.com/EkRf7H6.png)
-* Green Slot: **Equipment**
-* Yellow Slot: **Magnificite**
-* Red Slot: **Catalysts**
+* **Green Slot:** Equipment
+* **Yellow Slot:** Magnificite
+* **Red Slot:** Catalysts
 
 
 Once any equipment is inserted, it will tell which the minimum rank of Magnificite is required.
