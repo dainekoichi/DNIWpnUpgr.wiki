@@ -34,4 +34,23 @@ To increase success rates, you can do the following:
 * Use higher tier Magnificite. These provide a fixed increase for each rarity level the Magnificite is higher than the equipment.
 * Use Catalysts.
 
-# Upgrade Values
+# Upgrade Values and Scaling
+Weapons get increase damage and speed, while armors get increased defense. Note that there is a different scaling between Normal and Expert worlds.
+Below are reference values for the increase of each equipment.
+
+## Normal Worlds
+### Weapons
+* Flat Damage:  2.5%
+* Percent Damage: 0.7
+* Speed (caps at +10): 1.5%
+### Armor
+* Flat Defense: 0.5
+* Percent Defense: 3%
+## Expert Worlds
+### Weapons
+* Flat Damage:  3%
+* Percent Damage: 1
+* Speed (caps at +10): 2%
+### Armor
+* Flat Defense: 0.7
+* Percent Defense: 4%
