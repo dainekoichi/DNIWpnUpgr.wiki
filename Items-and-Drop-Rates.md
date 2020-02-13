@@ -7,27 +7,27 @@
 
 ### Magnificite
 * Crafted from Jewel of Magnification and respective tier materials.
-* Used to upgrade equipment.
+* Used to [upgrade](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#upgrade-basics) equipment.
 
 ### Reliquary Manibus
 * Crafted from Jewel of Magnification and other materials.
 * Used to open upgrade and extension interface using any anvil.
 
-### Energy Rune
-* 2% of being dropped by all enemies.
-* Used to Energize equipment.
-
 ### Catalysts
 * Crafted with gems, souls and respective biome materials.
-* See Catalysts section for more information.
+* See [Catalysts](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#catalysts) section for more information.
+
+### Energy Rune
+* 2% of being dropped by all enemies.
+* Used to [Energize](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#energizing) equipment.
 
 ### Refining Stone
-* Drops from Crystal Shards at a 5% chance instead of the regular drop.
+* Drops from [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) at a 5% chance instead of the regular drop.
 * Used to craft Jewel of Magnificence and EX Stones.
 
 ### Jewel of Magnificence
 * Crafted from Refining Stones and Jewels of Magnification.
-* Used to Limit Break equipment.
+* Used to [Limit Break](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#limit-breaking) equipment.
 
 ### Dull EX Stone
 * Low chance of being dropped by bosses.
@@ -35,7 +35,15 @@
 
 ### EX Stone
 * Crafted from Dull EX Stones.
-* Used to EX Upgrade weapons.
+* Used to [EX Upgrade](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#ex-upgrading) weapons.
+
+### Extensite
+* **ALWAYS** dropped by Extensite-infused enemies.
+* Used to apply [Extensions](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Extensions#extension-basics) to equipment.
+
+### Occludite
+* Crafted from Extensites
+* Used to [lock Extensions](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Extensions#occludites-and-extension-locking) in equipment.
 
 ## Boss Drops
 Bosses will drop the following:
