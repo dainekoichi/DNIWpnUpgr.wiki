@@ -37,20 +37,10 @@ To increase success rates, you can do the following:
 # Upgrade Values and Scaling
 Weapons get increase damage and speed, while armors get increased defense. Note that there is a different scaling between Normal and Expert worlds.
 Below are reference values for the increase of each equipment.
-
-## Normal Worlds
-### Weapons
-* Flat Damage:  2.5%
-* Percent Damage: 0.7
-* Speed (caps at +10): 1.5%
-### Armor
-* Flat Defense: 0.5
-* Percent Defense: 3%
-## Expert Worlds
-### Weapons
-* Flat Damage:  3%
-* Percent Damage: 1
-* Speed (caps at +10): 2%
-### Armor
-* Flat Defense: 0.7
-* Percent Defense: 4%
+| Bonus                      | Normal | Expert |
+|----------------------------|--------|--------|
+| Weapon Damage (Flat)       | 2.5%   | 3%     |
+| Weapon Damage (Percent)    | 0.7    | 1      |
+| Weapon Speed (caps at +10) | 1.5%   | 2%     |
+| Armor Defense (Flat)       | 0.5    | 0.7    |
+| Armor Defense (Percent)    | 3%     | 4%     |
