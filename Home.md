@@ -31,6 +31,5 @@ Upgraded weapons can deal more damage and are faster to use, while upgraded armo
   * [NKSHV](https://forums.terraria.org/index.php?members/nkshv.98192/) for the speed upgrade idea
   * [Joe Dolca](https://forums.terraria.org/index.php?members/joe-dolca.400/) for the expert scaling idea
   * [jopojelly](https://forums.terraria.org/index.php?members/jopojelly.37401/) for extracting my code when I lost it after reformatting my computer
-  * [Sumenora]() for testing my mod as soon as new versions of the mod come out
+  * [Sumenora](https://forums.terraria.org/index.php?members/sumenora.25326/) for testing my mod as soon as new versions of the mod come out
 * [PADS](https://www.facebook.com/pixelandartdeliveryservice/), my personal friend, for several sprites
-*
