@@ -1,6 +1,10 @@
 # Welcome to the DNI Weapon Upgrade wiki!
 This place will serve as a guide on how to get around with the mod.
 
+## Mod Information
+* Current Version: 1.6.0.1
+* [Changelog](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Changelog)
+
 ## Mod Guides
 * [Items and Drop Mechanics](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Items-and-Drop-Mechanics)
 * [Upgrade Mechanics](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics)
