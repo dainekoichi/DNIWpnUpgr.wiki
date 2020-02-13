@@ -5,6 +5,7 @@ To start upgrading your equipment, you will need the following:
 
 Once you have these, hold the Manibus in your hotbar, and right click on the anvil.
 An interface below your inventory will appear:
+
 ![](https://i.imgur.com/EkRf7H6.png)
 * Green Slot: **Equipment**
 * Yellow Slot: **Magnificite**
