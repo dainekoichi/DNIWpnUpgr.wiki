@@ -21,3 +21,17 @@ Once valid Magnificite has been inserted into the proper slot, it will show you 
 With this, you can now proceed with the upgrade.
 
 ![](https://i.imgur.com/TKlF5Ck.png)
+
+
+# Upgrade Success Rates Calculation and Failures
+Success rate by default is always **100%**.
+
+However, attempting to upgrade to +6 or higher, the success rate gets lowered by a small amount.
+
+If the upgrade attempt fails, your equipment gets downgraded by 1. However, if your weapon is +7 or higher, it has a small chance to be downgraded by 2.
+
+To increase success rates, you can do the following:
+* Use higher tier Magnificite. These provide a fixed increase for each rarity level the Magnificite is higher than the equipment.
+* Use Catalysts.
+
+# Upgrade Values
