@@ -1,0 +1,138 @@
+### v1.6.0.1
+* Fixed UI bugs
+
+### v1.6 - Extensions!
+* Migrated to tModLoader 0.12.6
+* Added the Extension system
+  * Added items
+    * Extensite
+    * Negative Extensite
+  * Added Extensite-infused Mobs
+* Changed Reliquary Ritus to Reliquary Manibus
+  * Changed sprite from staff to hammer
+  * Now needs anvils while holding the item to function
+  * Needs to be in range of the anvil to keep the interfaces open
+* Added hotkey for toggling functions and tooltips
+* Upgrade system changes/fixes
+  * Nerfed flat damage increase
+  * Fixed wrong start of success rate decrease on specific upgrade level
+  * Fixed overleveling issues
+* UI revamp to feel more like Goblin Reforge
+  * No more background and borders; less intrusive
+  * Color-coded item slot backgrounds
+
+### v1.5.0.2
+* Fixed Expert mode drops
+  * Treasure Bags now drop the following
+    * Jewels of Magnification (always drops 1, multiple by chance)
+    * Energy Runes (drops multiples by chance)
+    * Dull EX Stone (very low chance)
+
+### v1.5.0.1
+* Fixed drop rate for Dull EX Stones
+* Changed icon
+
+### v1.5
+* Migrated to tModLoader 0.11.5
+* Changed sprites and names for several items
+* Fixed Energy Rune problem with Max Stacks mod, it should now still require 50 Energy Runes
+* Fixed UI/text bugs
+* Fixed upgrade speed increase bug
+* Changed several texts in UI
+* Changed Limit Break item obtain method
+* Improved success rates for upgrading
+* Energizing now has effect on armor
+* Added new mechanic: EX Upgrade (for weapons only)
+
+### v1.4.0.2
+* Fixed Hellstone Upgrade Jewel rarity
+* Fixed a few UI element bugs
+  * Added number of jewels consumed on upgrade
+  * Fixed Energize tooltip, showing that it needs +10 or higher when it already is
+* Changed "Upgrade Jewels" to "Magnificite"
+* Changed icon (Got tired of the recolored Terra Blade)
+
+### v1.4.0.1
+* Fixed compatibility issue with ExperienceAndClasses mod
+
+### v1.4 - And you thought this mod was dead?
+* Migrated to tModLoader 0.11.4
+* Added Magnification Coatings, craftable items which can increase the max upgrade cap of an item!
+* Adjusted recipes (most hardmode jewels require more Magnification Jewels and give the amount required)
+* Improved catalyst effect rates
+* Improved upgrade success rates
+* Adjusted energizing mechanics
+  * Energizing is now fool-proof, it won't break items anymore!
+  * Energizing now needs max stack of Energy Runes
+  * Energy Runes now drop upon death (unaffected by multipliers)
+* Adjusted drop rates
+  * Bosses have significantly higher drop rates, and will now more drop jewels and runes
+
+### v1.3.2.1
+* Fixed another interface bug
+
+### v1.3.2
+* Fixed success mechanic
+* Fixed interface bug
+* Toned down jewel amount requirement & adjusted drop rate for jewel
+
+### v1.3.1
+* Adjusted energizing-related mechanics
+* Fixed Energy Rune description
+
+### v1.3.0.2
+* Changed Luminite Upgrade Jewel ingredient from Luminite Bar to Luminite Ore
+
+### v1.3.0.1
+* Reliquary Ritus now compatible with Power Attacks
+
+### v1.3
+* Added Energy Runes, which can upgrade equipment one more time after +10!
+* Catalysts can only break upon non-successful upgrades
+* Adjusted recipe for catalysts
+* Adjusted drop rates for jewels
+* Changed 'Reliquary Crux' to 'Reliquary Ritus'
+
+### v1.2.4
+* Now uses multiple jewels
+
+### v1.2.3.2
+* Fixed Buffer Catalyst bug (again)
+
+### v1.2.3.1
+* Fixed weapon scaling 
+
+### v1.2.3
+* Added additional flat damage
+* Added expert scaling
+* Fixed incorrect recipe for High Metal Upgrade Jewel
+
+### v1.2.2
+* Improved item detection (should work with Reforge Armors by Dark-Assassin)
+* Added additional defense (+0.5 per upgrade level)
+
+### v1.2.1
+* Fixed bug where Buffer Catalyst does not work
+
+### v1.2.0 - Catalysts and armors
+* Replaced Omen Nullifier with catalysts
+* Armors are now upgradeable, giving up to 40% more defense
+
+### v1.1.2 - Oops, that was embarrassing
+* Removed debug texts
+
+### v1.1.1
+* Fixed crashes with Rarity 11 weapons, for now these will be treated liek Rarity 10 weapons
+* Fixed bug where the calculation uses the weapon's rarity after being modified
+
+### v1.1.0 - Overhaul of changes!
+* Upgrade jewels are now tiered
+* Upgrade success rate mechanic changed
+* Max upgrade weapons now deal 35% more damage instead of 100%
+* Max upgrade weapons are now 15% more faster to use
+
+### v1.0.1
+* Fixed multiplayer bug
+
+### v1.0
+* Initial Version
