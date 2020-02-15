@@ -76,5 +76,5 @@ Below is a list of all possible extensions equipment will get:
 * "when moving"
 * "Up to *x* based on missing health"
 * "Up to *x* based on remaining health"
-**Note**: 
-Extensions can have the same type but different conditions IE: Your weapon can both have +30% damage and +30% damage during the day.
+
+**Note**: Extensions can have the same type but different conditions IE: Your weapon can both have +30% damage and +30% damage during the day.
