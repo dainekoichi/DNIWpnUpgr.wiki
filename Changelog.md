@@ -1,3 +1,6 @@
+### v1.6.0.3
+* Removed debug text on player hit
+
 ### v1.6.0.2
 * Fixed major errors regarding dodge, survival, and immunity frame mechanics
 * Fixed unloading issues
