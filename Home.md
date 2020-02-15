@@ -23,6 +23,7 @@ Upgraded weapons can deal more damage and are faster to use, while upgraded armo
 * [Extensions](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Extensions)
   * [Extension Basics](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Extensions#extension-basics)
   * [Occludites and Extension Locking](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Extensions#extension-basics)
+  * [Extension Values](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Extensions#extension-values)
 
 ## Credits and Special Thanks
 * Everyone in the tModLoader Discord server
