@@ -1,3 +1,8 @@
+### v1.6.0.2
+* Fixed major errors regarding dodge, survival, and immunity frame mechanics
+* Fixed unloading issues
+* Fixed armor checking
+
 ### v1.6.0.1
 * Fixed UI bugs
 
