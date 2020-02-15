@@ -32,3 +32,49 @@ Do note that some extension values have **negative values**! Not all Extensions 
 Occludites are jewels crafted from Extensites that allow you to lock the Extension that you want to keep when rerolling for new ones. Simply insert the Occludite on the slot where you want to lock the specific Extension, and the interface should show you that it's locked.
 
 ![](https://i.imgur.com/a5Xzz8M.png)
+
+## Extension Values
+Below is a list of all possible extensions equipment will get:
+
+**Weapons:**
+* **-20 to +30** damage ***[1]***
+* **-20% to +30%** damage ***[1]***
+* **-20% to +30%** critical chance ***[1]***
+* **-20% to +30%** knockback ***[1]***
+* **-20% to +30%** speed ***[1]***
+* **1% to 30%** not to consume ammo *(applicable to items that use ammo)*
+* **1% to 30%** velocity *(applicable to ranged weapons that use ammo)*
+* **1% to 30%** reduced mana cost *(applicable to any weapon that uses mana)*
+* Heal **1 to 10** health on enemy kill *(works on melee weapons that do slash animation)*
+* **1% to 10%** chance to drop twice the loot on enemy kill *(works on melee weapons that do slash animation)*
+
+**Armor:**
+* max life
+* max mana
+* sec immunity time when hit
+* life regen
+* % dodge chance
+* % melee crit chance
+* % melee damage
+* % ranged crit chance
+* % ranged damage
+* % magic crit chance
+* % magic damage
+* % thrown crit chance
+* % thrown damage
+* flight time
+* % to survive hits
+* % damage reduction
+* % minion damage
+* % minion slots
+
+***[1]***: Will possibly have the following conditions:
+* No condition
+* "during the day"
+* "during the night"
+* "when stationary"
+* "when moving"
+* "Up to *x* based on missing health"
+* "Up to *x* based on remaining health"
+**Note**: 
+Extensions can have the same type but different conditions IE: Your weapon can both have +30% damage and +30% damage during the day.
