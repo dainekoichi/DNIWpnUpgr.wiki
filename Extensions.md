@@ -26,7 +26,9 @@ Once done, you should see the applied options below:
 
 ![](https://i.imgur.com/HqbYEzA.png)
 
-Do note that some extension values have **negative values**! Not all Extensions are good, so make sure you reroll good ones!
+**Several items to note:**
+* Some extension values have **negative values**! Not all Extensions are good, so make sure you reroll good ones!
+* The number of extensions you can get for your item will depend on how many times your item has been [limit broken](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#limit-breaking)!
 
 ## Occludites and Extension Locking
 Occludites are jewels crafted from Extensites that allow you to lock the Extension that you want to keep when rerolling for new ones. Simply insert the Occludite on the slot where you want to lock the specific Extension, and the interface should show you that it's locked.
