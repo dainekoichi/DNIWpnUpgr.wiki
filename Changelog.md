@@ -1,3 +1,6 @@
+### v1.6.0.4
+* Added title for which interface is opened
+
 ### v1.6.0.3
 * Removed debug text on player hit
 
