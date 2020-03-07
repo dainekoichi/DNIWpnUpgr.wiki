@@ -2,7 +2,7 @@
 This place will serve as information about what the mod is and what it does.
 
 ## Mod Information
-* Current Version: 1.6.0.4
+* Current Version: 1.6.0.5
 * [Changelog](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Changelog)
 
 ## What is the DNI Equipment Upgrade mod?
