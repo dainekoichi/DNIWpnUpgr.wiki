@@ -1,3 +1,6 @@
+### v1.6.0.5
+* Fixed and updated UI text
+
 ### v1.6.0.4
 * Added title for which interface is opened
 
