@@ -1,4 +1,4 @@
-> **NOTE: This page will NOT contain any crafting recipes. Consult your favoring recipe mod or your local Guide for those!**
+> **NOTE: This page will NOT contain any crafting recipes. Consult your favorite recipe mod or your local Guide for those!**
 
 ## Items
 ### Jewel of Magnification
