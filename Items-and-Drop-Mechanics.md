@@ -3,8 +3,8 @@
 ## Items
 ### Jewel of Magnification
 * 4% of being dropped by all enemies, but drop rate scales higher at specific conditions:
-** x1.5 in Expert mode
-** x1.5 in Hard mode
+  * x1.5 in Expert mode
+  * x1.5 in Hard mode
 * Used to craft Magnificite, the Reliquary Manibus, and most of other items.
 
 ### Magnificite
