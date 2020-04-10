@@ -1,3 +1,8 @@
+### v1.7 - Calamity Compatibility!
+* Added new items and recipes based on Calamity mod
+* Code cleanup and shortening
+* Added Mod Config to automatically display Upgrade/Extension info on tooltips
+
 ### v1.6.0.5
 * Fixed and updated UI text
 
