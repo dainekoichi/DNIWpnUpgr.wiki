@@ -1,3 +1,9 @@
+### v1.7.1
+* Migrated to tModLoader 0.11.7.5
+* Fixed Buffer Catalyst recipe
+* Disabled attack speed increase on ranged weapons for now
+* Nerfed defense increase on ugpraded armor
+
 ### v1.7 - Calamity Compatibility!
 * Added new items and recipes based on Calamity mod
 * Code cleanup and shortening
