@@ -1,3 +1,7 @@
+### v1.7.2
+* Fixed defense calculation for equipment
+* Accidentally added EX to armor after a certain version, but now has an effect: an extra Extension slot!
+
 ### v1.7.1
 * Migrated to tModLoader 0.11.7.5
 * Fixed Buffer Catalyst recipe
