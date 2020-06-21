@@ -2,13 +2,18 @@
 This place will serve as information about what the mod is and what it does.
 
 ## Mod Information
-* Current Version: 1.8
+* Current Version: v1.8.0.1
 * [Changelog](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Changelog)
 
 ## What is the DNI Equipment Upgrade mod?
-This mod allows you to upgrade your equipment using mod-exclusive items.
+This mod allows you to add upgrades and extensions to your equipment using mod-exclusive items.
 
-Upgraded weapons can deal more damage and are faster to use, while upgraded armors can provide more defense!
+Upgrades:
+* Weapons can deal more damage and are faster to use!
+* Armor can provide more defense!
+
+Extensions:
+* Further stats and effects for your weapons and armor!
 
 ## Mod Guides
 * [Items and Drop Mechanics](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Items-and-Drop-Mechanics)
