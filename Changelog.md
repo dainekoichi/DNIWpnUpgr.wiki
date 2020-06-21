@@ -1,3 +1,6 @@
+### v1.8.0.1
+* Fixed Calamity item rarity checking
+
 ### v1.8
 * Fixed item rarity checking due to bug with junk rarity items
 * Added auto-roller for Upgrade
