@@ -32,6 +32,7 @@ Extensions:
 
 ## Credits and Special Thanks
 * Everyone in the tModLoader Discord server
+* Everyone in my Discord server for constant feedback and suggestions <3
 * Terraria Community Forum members
   * [SirUmnei](https://forums.terraria.org/index.php?members/14421/) for the rarity-based upgrade and catalyst ideas
   * [NKSHV](https://forums.terraria.org/index.php?members/98192/) for the speed upgrade idea
