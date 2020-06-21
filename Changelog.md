@@ -1,3 +1,13 @@
+### v1.8
+* Fixed item rarity checking due to bug with junk rarity items
+* Added auto-roller for Upgrade
+
+### v1.7.2.2
+* Fixed Extensions UI not showing the 4th Extension on armor
+
+### v1.7.2.1
+* Removed debug text when applying Extensions to items
+
 ### v1.7.2
 * Fixed defense calculation for equipment
 * Accidentally added EX to armor after a certain version, but now has an effect: an extra Extension slot!
