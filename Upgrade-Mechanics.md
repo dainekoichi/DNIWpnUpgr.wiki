@@ -44,7 +44,7 @@ Below are reference values for the increase of each equipment.
 | Weapon Damage (Percent)    | 0.7    | 1      |
 | Weapon Speed (caps at +10) | 1.5%   | 2%     |
 | Armor Defense (Flat)       | 0.5    | 0.7    |
-| Armor Defense (Percent)    | 3%     | 4%     |
+| Armor Defense (Percent)    | 1%     | 2%     |
 
 ## Catalysts
 Upgrade catalysts help upgrades in a different manner. They can either increase or decrease your success rate with matching trade-offs.
@@ -95,3 +95,8 @@ However, EX Upgrade requires the following:
 
 Once an EX item has been upgraded, it will have **EX** in the end of its name instead of **+n**. Any tooltip indicators for limit breaks and energize will not show up anymore. It will also gain a significant amount of damage.
 
+## Auto-Upgrade
+As of v1.8, the Upgrade interface can now do multiple attempts in 1 press!
+Just indicate the level you want to stop it to, and it'll instantly process all your attempts, until it reaches the desired level or it cannot upgrade anymore.
+
+![](https://i.imgur.com/ANMkXge.gif)
