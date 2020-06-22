@@ -1,3 +1,12 @@
+### v1.9
+* Extension changes
+  * Extension values are generally nerfed
+  * Added selective Extension locking
+  * Removed Occludite requirement
+* Occludite can be recrafted to Extensite
+  * Will be removed next major version
+* Added Mod Config for customizing UI Text Colors
+
 ### v1.8.0.1
 * Fixed Calamity item rarity checking
 
