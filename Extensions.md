@@ -39,6 +39,7 @@ The clickable icons beside existing Extensions have the following lock modes and
 * All (full dark)
 
 See demonstration below:
+
 ![](https://i.imgur.com/dhkza9q.gif)
 
 ## Extension Values
