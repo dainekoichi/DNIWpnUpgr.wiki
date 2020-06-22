@@ -30,45 +30,54 @@ Once done, you should see the applied options below:
 * Some extension values have **negative values**! Not all Extensions are good, so make sure you reroll good ones!
 * The number of extensions you can get for your item will depend on how many times your item has been [limit broken](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#limit-breaking)!
 
-## Occludites and Extension Locking
-Occludites are jewels crafted from Extensites that allow you to lock the Extension that you want to keep when rerolling for new ones. Simply insert the Occludite on the slot where you want to lock the specific Extension, and the interface should show you that it's locked.
+## Extension Locking
+Extensions can be selectively locked at the cost of consuming 1 more Extensite per slot.
+The clickable icons beside existing Extensions have the following lock modes and their corresponding indicators:
+* None
+* Effect (1/3 dark)
+* Effect and Condition (2/3 dark)
+* All (full dark)
 
-![](https://i.imgur.com/a5Xzz8M.png)
+See demonstration below:
+
+![](https://i.imgur.com/dhkza9q.gif)
 
 ## Extension Values
+_Updated as of v1.9_
+
 Below is a list of all possible extensions equipment will get:
 
 **Weapons:**
-* **-20 to +30** damage ***[1]***
-* **-20% to +30%** damage ***[1]***
-* **-20% to +30%** critical chance ***[1]***
-* **-20% to +30%** knockback ***[1]***
-* **-20% to +30%** speed ***[1]***
-* **1% to 30%** not to consume ammo *(applicable to items that use ammo)*
-* **1% to 30%** velocity *(applicable to ranged weapons that use ammo)*
-* **1% to 30%** reduced mana cost *(applicable to any weapon that uses mana)*
+* **-5 to +10** damage ***[1]***
+* **-5% to +10%** damage ***[1]***
+* **-5% to +10%** critical chance ***[1]***
+* **-5% to +10%** knockback ***[1]***
+* **-5% to +10%** speed ***[1]***
+* **1% to 10%** not to consume ammo *(applicable to items that use ammo)*
+* **1% to 10%** velocity *(applicable to ranged weapons that use ammo)*
+* **1% to 10%** reduced mana cost *(applicable to any weapon that uses mana)*
 * Heal **1 to 10** health on enemy kill *(works on melee weapons that do slash animation)*
 * **1% to 10%** chance to drop twice the loot on enemy kill *(works on melee weapons that do slash animation)*
 
 **Armor:**
-* max life
-* max mana
-* sec immunity time when hit
-* life regen
-* % dodge chance
-* % melee crit chance
-* % melee damage
-* % ranged crit chance
-* % ranged damage
-* % magic crit chance
-* % magic damage
-* % thrown crit chance
-* % thrown damage
-* flight time
-* % to survive hits
-* % damage reduction
-* % minion damage
-* % minion slots
+* **+1 to +10** max life
+* **+1 to +10** max mana
+* **+0.5 to +1** sec immunity time when hit
+* **+1 to +2** life regen
+* **+1% to +5%** dodge chance
+* **-5% to +10%** melee crit chance
+* **-5% to +10%** melee damage
+* **-5% to +10%** ranged crit chance
+* **-5% to +10%** ranged damage
+* **-5% to +10%** magic crit chance
+* **-5% to +10%** magic damage
+* **-5% to +10%** thrown crit chance
+* **-5% to +10%** thrown damage
+* **+1 to +3** flight time
+* **+1% to +5%** to survive hits
+* +1% to +5% damage reduction
+* -5% to +10% minion damage
+* +1 to +3 minion slots
 
 ***[1]***: Will possibly have the following conditions:
 * No condition
