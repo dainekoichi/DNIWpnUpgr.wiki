@@ -12,7 +12,7 @@ You use these to add Extensions to your equipment.
 
 To open the Extension interface, hold your toggle button (LeftAlt by default) then do the usual with your Reliquary Manibus. Once open you will see a familiar interface below your inventory:
 
-![](https://i.imgur.com/EkRf7H6.png)
+![](https://i.imgur.com/QnBb1cd.png)
 
 * **Green Slot**: Equipment
 * **Yellow Slot**: Extensite
