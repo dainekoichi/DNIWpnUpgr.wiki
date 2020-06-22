@@ -27,7 +27,7 @@ Extensions:
   * [EX Upgrading](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#ex-upgrading)
 * [Extensions](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Extensions)
   * [Extension Basics](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Extensions#extension-basics)
-  * [Occludites and Extension Locking](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Extensions#extension-basics)
+  * [Extension Locking](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Extensions#extension-locking)
   * [Extension Values](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Extensions#extension-values)
 
 ## Credits and Special Thanks
