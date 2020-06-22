@@ -12,23 +12,23 @@ You use these to add Extensions to your equipment.
 
 To open the Extension interface, hold your toggle button (LeftAlt by default) then do the usual with your Reliquary Manibus. Once open you will see a familiar interface below your inventory:
 
-![](https://i.imgur.com/p4KeDPK.png)
+![](https://i.imgur.com/EkRf7H6.png)
 
 * **Green Slot**: Equipment
 * **Yellow Slot**: Extensite
-* **Red Slot**: [Occludite](#occludites-and-extension-locking)
 
 Put in your Equipment and Extensite, and hit the button on the right to apply your options.
 
-![](https://i.imgur.com/p6meoOM.png)
+![](https://i.imgur.com/yXQbqYJ.png)
 
-Once done, you should see the applied options below:
+Once done, you should see the applied option/s below:
 
-![](https://i.imgur.com/HqbYEzA.png)
+![](https://i.imgur.com/lKrgraI.png)
 
 **Several items to note:**
 * Some extension values have **negative values**! Not all Extensions are good, so make sure you reroll good ones!
 * The number of extensions you can get for your item will depend on how many times your item has been [limit broken](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#limit-breaking)!
+* EX armor do not get any additional defense, but instead gain another Extension slot!
 
 ## Extension Locking
 Extensions can be selectively locked at the cost of consuming 1 more Extensite per slot.
