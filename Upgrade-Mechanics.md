@@ -93,7 +93,7 @@ However, EX Upgrade requires the following:
 * Max Rank
 * Energized
 
-Once an item has been upgraded to EX level, it will have **EX** in the end of its name instead of **+n**. Any tooltip indicators for limit breaks and energize will not show up anymore. EX weapons will have significant boost in damage, while EX armor will have an extra [https://github.com/dainekoichi/DNIWpnUpgr/wiki/Extensions#extension-basics](Extension slot) .
+Once an item has been upgraded to EX level, it will have **EX** in the end of its name instead of **+n**. Any tooltip indicators for limit breaks and energize will not show up anymore. EX weapons will have significant boost in damage, while EX armor will have an extra [Extension Slot](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Extensions#extension-basics).
 
 ## Auto-Upgrade
 As of v1.8, the Upgrade interface can now do multiple attempts in 1 press!
