@@ -84,7 +84,7 @@ Each Limit Break will increase your upgrade cap by 5, up to 3 times.
 With Max Limit Break, your equipment can be upgraded up to +25!
 
 ## EX Upgrading
-EX Upgrading is the final upgrade mechanic, **only applicable to weapons.**
+EX Upgrading is the final upgrade mechanic.
 
 Bosses will have a very low chance of dropping a Dull EX Stone. Craft this into a usable EX Stone to be able to EX Upgrade your weapon.
 
@@ -93,7 +93,7 @@ However, EX Upgrade requires the following:
 * Max Rank
 * Energized
 
-Once an EX item has been upgraded, it will have **EX** in the end of its name instead of **+n**. Any tooltip indicators for limit breaks and energize will not show up anymore. It will also gain a significant amount of damage.
+Once an item has been upgraded to EX level, it will have **EX** in the end of its name instead of **+n**. Any tooltip indicators for limit breaks and energize will not show up anymore. EX weapons will have significant boost in damage, while EX armor will have an extra [https://github.com/dainekoichi/DNIWpnUpgr/wiki/Extensions#extension-basics](Extension slot) .
 
 ## Auto-Upgrade
 As of v1.8, the Upgrade interface can now do multiple attempts in 1 press!
