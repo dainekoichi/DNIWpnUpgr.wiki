@@ -1,3 +1,13 @@
+### v1.9.2.1
+* Fixed bug in Thorium item requirement for Blood Orange rarity
+
+### v1.9.2
+* Fixed crash when both Calamity and Thorium are present
+* Adjusted rarity of Thorium (Primordial) Magnificite
+
+### v1.9.1
+* Added Thorium compatibility
+
 ### v1.9
 * Extension changes
   * Extension values are generally nerfed
