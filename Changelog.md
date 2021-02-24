@@ -1,3 +1,14 @@
+### v1.9.2.4
+* Fixed crash when upgrading while having empty extensions locked
+* Minor mod icon update
+
+### v1.9.2.3
+* Fixed crash when applying extension without any equipment
+* Fixed Shadowspec rarity errors
+
+### v1.9.2.2
+* Fixed crash when detecting rarity of non-Blood Orange items for Thorium
+
 ### v1.9.2.1
 * Fixed bug in Thorium item requirement for Blood Orange rarity
 
