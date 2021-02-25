@@ -5,6 +5,12 @@ This place will serve as information about what the mod is and what it does.
 * Current Version: v1.9.2.4
 * [Changelog](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Changelog)
 
+## Mod Compatibility
+* Calamity: _Added mod compatibility_
+* Thorium: _Added mod compatibility_
+* Elements Awoken: _Compatible but with issues_
+  * Cosmilite(Calamity) and Primordial(Thorium) Magnificite aren't working properly due to the other mod possibly decreasing the rarity of items that have a base rarity of 13.
+
 ## What is the DNI Equipment Upgrade mod?
 This mod allows you to add upgrades and extensions to your equipment using mod-exclusive items.
 
