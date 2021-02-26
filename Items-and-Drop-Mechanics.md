@@ -43,10 +43,6 @@
 * **ALWAYS** dropped by Extensite-infused enemies.
 * Used to apply [Extensions](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Extensions#extension-basics) to equipment.
 
-### Occludite
-* Crafted from Extensites
-* Used to [lock Extensions](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Extensions#occludites-and-extension-locking) in equipment.
-
 ## Boss Drops
 Bosses will drop the following:
 * Multiple Jewels of Magnification (higher drop rate than normal enemies)
