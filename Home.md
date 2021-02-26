@@ -13,6 +13,9 @@ This place will serve as information about what the mod is and what it does.
 * Calamity: _Added mod compatibility_
 * Thorium: _Added mod compatibility_
 * Elements Awoken: _Compatible but with issues_
+
+## Known issues:
+* Elements Awoken mod:
   * Cosmilite(Calamity) and Primordial(Thorium) Magnificite aren't working properly due to the other mod possibly decreasing the rarity of items that have a base rarity of 13.
 
 ## What is the DNI Equipment Upgrade mod?
