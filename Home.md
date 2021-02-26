@@ -1,5 +1,5 @@
 # Welcome to the DNI Equipment Upgrade wiki!
-<div align="center"> ![](https://i.imgur.com/6G0SIvQ.png) </div>
+<div align="center"> ![Logo](https://i.imgur.com/6G0SIvQ.png) </div>
 
 This place will serve as information about what the mod is and what it does.
 
