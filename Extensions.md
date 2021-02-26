@@ -40,7 +40,7 @@ The clickable icons beside existing Extensions have the following lock modes and
 
 See demonstration below:
 
-![](https://i.imgur.com/ktEqoTqs.gif)
+![](https://i.imgur.com/m2KaRdS.gif)
 
 ## Extension Values
 _Updated as of v1.9_
