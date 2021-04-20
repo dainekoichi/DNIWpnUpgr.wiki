@@ -12,6 +12,7 @@ This place will serve as information about what the mod is and what it does.
 * Calamity: _Added mod compatibility_
 * Thorium: _Added mod compatibility_
 * Elements Awoken: _Compatible but with issues_
+* Any of the Max Stack Plus mods: _Incompatible if equip max stacks are adjusted_
 
 ## Known issues:
 * Elements Awoken mod:
