@@ -1,3 +1,7 @@
+### v1.10 - tML v2022.7.58.7
+* Migrated to tML 1.4
+* Removed Occludite (obsolete item)
+
 ### v1.9.2.4
 * Fixed crash when upgrading while having empty extensions locked
 * Minor mod icon update
