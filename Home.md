@@ -5,7 +5,7 @@
 This place will serve as information about what the mod is and what it does.
 
 ## Mod Information
-* Current Version: v1.9.2.4
+* Current Version: v1.10
 * [Changelog](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Changelog)
 
 ## Mod Compatibility
