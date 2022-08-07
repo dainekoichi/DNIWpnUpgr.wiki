@@ -7,14 +7,14 @@ This place will serve as information about what the mod is and what it does.
 * Current Version: v2.0
 * [Changelog](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Changelog)
 
-##Upcoming features:
-* ~~Catalysts (replaces the Omen Nullifier)~~ DONE
-* ~~Rarity based Upgrades~~ DONE
-* ~~Speed Upgrades~~ DONE
-* ~~Armor Upgrades~~ DONE
-* ~~Options: Like prefix effects but more dynamic!~~ DONE (Now called Extensions)
-* ~~Auto-roller for Upgrades~~ DONE (Auto-Upgrade)
-* ~~Selective Locking for Extensions~~ DONE
+##U pcoming features:
+* ~~Catalysts (replaces the Omen Nullifier)~~
+* ~~Rarity based Upgrades~~
+* ~~Speed Upgrades~~
+* ~~Armor Upgrades~~
+* ~~Options: Like prefix effects but more dynamic!~~ **Extensions**
+* ~~Auto-roller for Upgrades~~ **Auto-Upgrade**
+* ~~Selective Locking for Extensions~~
 * Auto-roller for Extensions
 
 ## Mod Compatibility
