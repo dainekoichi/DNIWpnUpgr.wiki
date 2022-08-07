@@ -77,7 +77,7 @@ For example:
 * The new percent damage increase in a normal world will be ((2.5 * 10) * 1.4) = 35% increase instead of the normal 25%.
 
 ## Limit Breaking
-Jewels of Magnificence, when inserted in the yellow slot of the upgrade interface, will you to increase the upgrade cap of your equipment.
+Resplendite, when inserted in the yellow slot of the upgrade interface, will you to increase the upgrade cap of your equipment.
 
 Each Limit Break will increase your upgrade cap by 5, up to 3 times.
 
