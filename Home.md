@@ -12,8 +12,8 @@ This place will serve as information about what the mod is and what it does.
 * ~~Rarity based Upgrades~~
 * ~~Speed Upgrades~~
 * ~~Armor Upgrades~~
-* ~~Options: Like prefix effects but more dynamic!~~ **Extensions**
-* ~~Auto-roller for Upgrades~~ **Auto-Upgrade**
+* ~~Options: Like prefix effects but more dynamic!~~
+* ~~Auto-roller for Upgrades~~
 * ~~Selective Locking for Extensions~~
 * Auto-roller for Extensions
 
