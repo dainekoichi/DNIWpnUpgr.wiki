@@ -38,17 +38,7 @@ Extensions:
 ## Mod Guides
 * [Items and Drop Mechanics](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Items-and-Drop-Mechanics)
 * [Upgrade Mechanics](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics)
-  * [Upgrade Basics](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#upgrade-basics)
-  * [Upgrade Success Rates Calculation and Failures](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#upgrade-success-rates-calculation-and-failures)
-  * [Upgrade Values and Scaling](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#upgrade-values-and-scaling)
-  * [Catalysts](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#catalysts)
-  * [Energizing](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#energizing)
-  * [Limit Breaking](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#limit-breaking)
-  * [EX Upgrading](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#ex-upgrading)
 * [Extensions](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Extensions)
-  * [Extension Basics](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Extensions#extension-basics)
-  * [Extension Locking](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Extensions#extension-locking)
-  * [Extension Values](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Extensions#extension-values)
 
 ## Credits and Special Thanks
 * Everyone in the tModLoader Discord server
