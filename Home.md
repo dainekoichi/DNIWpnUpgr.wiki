@@ -1,7 +1,15 @@
 
 # Welcome to the DNI Equipment Upgrade wiki!
 
-This place will serve as information about what the mod is and what it does.
+## What is the DNI Equipment Upgrade mod?
+This mod allows you to add upgrades and extensions to your equipment using mod-exclusive items.
+
+Upgrades:
+* Weapons can deal more damage and are faster to use!
+* Armor can provide more defense!
+
+Extensions:
+* Further stats and effects for your weapons and armor!
 
 ## Mod Information
 * Current Version: v2.0
@@ -26,16 +34,6 @@ This place will serve as information about what the mod is and what it does.
 ## Known issues:
 * Elements Awoken mod:
   * Cosmilite(Calamity) and Primordial(Thorium) Magnificite aren't working properly due to the other mod possibly decreasing the rarity of items that have a base rarity of 13.
-
-## What is the DNI Equipment Upgrade mod?
-This mod allows you to add upgrades and extensions to your equipment using mod-exclusive items.
-
-Upgrades:
-* Weapons can deal more damage and are faster to use!
-* Armor can provide more defense!
-
-Extensions:
-* Further stats and effects for your weapons and armor!
 
 ## Mod Guides
 * [Items and Drop Mechanics](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Items-and-Drop-Mechanics)
