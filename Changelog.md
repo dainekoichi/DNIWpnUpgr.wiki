@@ -1,3 +1,18 @@
+### v2.0
+* Changed mod icon
+* Fixed Infused mobs not dropping any Extensite
+* Fixed issue with summons not having increased damage from upgrades
+* More internal internal code changes
+
+### v1.11.0.1
+* Fixed Language issue that caused item to show up with raw class names
+
+### v1.11
+* Implementation Language Localization system for allowing accessible translations
+* Fixed Dull EX Stone drop, should be bosses only
+* Fixed Catalyst detection issues
+* Lots of internal code changes
+
 ### v1.10 - tML v2022.7.58.7
 * Migrated to tML 1.4
 * Removed Occludite (obsolete item)
