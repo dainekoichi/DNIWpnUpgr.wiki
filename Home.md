@@ -15,7 +15,7 @@ Extensions:
 * Current Version: v2.0
 * [Changelog](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Changelog)
 
-## Upcoming features
+## Upcoming Features
 * ~~Catalysts (replaces the Omen Nullifier)~~
 * ~~Rarity based Upgrades~~
 * ~~Speed Upgrades~~
@@ -31,7 +31,7 @@ Extensions:
 * Elements Awoken: _Compatible but with issues_
 * Any of the Max Stack Plus mods: _Incompatible if equip max stacks are adjusted_
 
-## Known issues:
+## Known Issues
 * Elements Awoken mod:
   * Cosmilite(Calamity) and Primordial(Thorium) Magnificite aren't working properly due to the other mod possibly decreasing the rarity of items that have a base rarity of 13.
 
