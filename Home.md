@@ -7,7 +7,7 @@ This place will serve as information about what the mod is and what it does.
 * Current Version: v2.0
 * [Changelog](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Changelog)
 
-##U pcoming features:
+## Upcoming features:
 * ~~Catalysts (replaces the Omen Nullifier)~~
 * ~~Rarity based Upgrades~~
 * ~~Speed Upgrades~~
