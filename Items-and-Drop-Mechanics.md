@@ -27,7 +27,7 @@
 * Drops from [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) at a 5% chance instead of the regular drop.
 * Used to craft Jewel of Magnificence and EX Stones.
 
-### Jewel of Magnificence
+### Resplendite
 * Crafted from Refining Stones and Jewels of Magnification.
 * Used to [Limit Break](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#limit-breaking) equipment.
 
