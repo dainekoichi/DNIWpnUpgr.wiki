@@ -13,7 +13,7 @@
 * Fixed Catalyst detection issues
 * Lots of internal code changes
 
-### v1.10 - tML v2022.7.58.7
+### v1.10
 * Migrated to tML 1.4
 * Removed Occludite (obsolete item)
 
