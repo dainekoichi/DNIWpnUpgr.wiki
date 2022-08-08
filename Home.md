@@ -1,7 +1,4 @@
-
-# Welcome to the DNI Equipment Upgrade wiki!
-
-## What is the DNI Equipment Upgrade mod?
+# What does this mod do?
 This mod allows you to add upgrades and extensions to your equipment using mod-exclusive items.
 
 Upgrades:
@@ -11,11 +8,11 @@ Upgrades:
 Extensions:
 * Further stats and effects for your weapons and armor!
 
-## Mod Information
+# Mod Information
 * Current Version: v2.0
 * [Changelog](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Changelog)
 
-## Upcoming Features
+# Upcoming Features
 * ~~Catalysts (replaces the Omen Nullifier)~~
 * ~~Rarity based Upgrades~~
 * ~~Speed Upgrades~~
@@ -25,22 +22,22 @@ Extensions:
 * ~~Selective Locking for Extensions~~
 * Auto-roller for Extensions
 
-## Mod Compatibility
+# Mod Compatibility
 * Calamity: _Added mod compatibility_
 * Thorium: _Added mod compatibility_
 * Elements Awoken: _Compatible but with issues_
 * Any of the Max Stack Plus mods: _Incompatible if equip max stacks are adjusted_
 
-## Known Issues
+# Known Issues
 * Elements Awoken mod:
   * Cosmilite(Calamity) and Primordial(Thorium) Magnificite aren't working properly due to the other mod possibly decreasing the rarity of items that have a base rarity of 13.
 
-## Mod Guides
+# Mod Guides
 * [Items and Drop Mechanics](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Items-and-Drop-Mechanics)
 * [Upgrade Mechanics](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics)
 * [Extensions](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Extensions)
 
-## Credits and Special Thanks
+# Credits and Special Thanks
 * Everyone in the tModLoader Discord server
 * Everyone in my Discord server for constant feedback and suggestions <3
 * Terraria Community Forum members
