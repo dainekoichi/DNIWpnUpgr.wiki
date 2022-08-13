@@ -8,10 +8,6 @@ Upgrades:
 Extensions:
 * Further stats and effects for your weapons and armor!
 
-# Mod Information
-* Current Version: v2.0
-* [Changelog](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Changelog)
-
 # Upcoming Features
 * ~~Catalysts (replaces the Omen Nullifier)~~
 * ~~Rarity based Upgrades~~
