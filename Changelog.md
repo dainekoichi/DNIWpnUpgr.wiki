@@ -1,3 +1,14 @@
+### v2.1
+* Reworked cross-mod compatibility, future cross-mod implementations with custom rarities should be a little easier to implement
+* Fixed mod crash when Calamity is present
+
+### v2.0.2
+* Fixed major issues with Language file
+
+### v2.0.1
+* Fixed issue with normal mobs not dropping anything related to the mod
+* Adjusted and simplified drop rates to Normal vs. Expert
+
 ### v2.0
 * Changed mod icon
 * Fixed Infused mobs not dropping any Extensite
