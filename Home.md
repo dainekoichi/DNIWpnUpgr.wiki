@@ -16,7 +16,7 @@ Extensions:
 * ~~Options: Like prefix effects but more dynamic!~~
 * ~~Auto-roller for Upgrades~~
 * ~~Selective Locking for Extensions~~
-* Auto-roller for Extensions
+* ~~Auto-roller for Extensions~~
 
 # Mod Compatibility
 * Calamity: _Added mod compatibility_
@@ -25,6 +25,7 @@ Extensions:
 * Any of the Max Stack Plus mods: _Incompatible if equip max stacks are adjusted_
 
 # Known Issues
+* Last Prism does not apply upgraded damage; it could be either a base Terraria or a tModLoader issue, still investigating.
 * Elements Awoken mod:
   * Cosmilite(Calamity) and Primordial(Thorium) Magnificite aren't working properly due to the other mod possibly decreasing the rarity of items that have a base rarity of 13.
 
