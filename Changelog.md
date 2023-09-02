@@ -1,3 +1,23 @@
+### v2.3
+* Migrated to tML v2023.6.25.32 - 1.4.4.9
+* Localization overhaul (due to tModLoader update)
+* Added hardcoded blacklist of NPC IDs to prevent infusion (like Skeletron&Prime Hands, etc.)
+  * Note that this blacklist will only include Vanilla NPCs.
+* Nerfed infused mob stats:
+  * Removed defense improvement
+  * Damage increase: From 50% -> To 25%
+  * Health increase: From 100% -> To 50%
+* Disabled upgrading of Last Prism (for now, to prevent wasting upgrade materials on it)
+  * This is due to the Last Prism having its own damage calculation, either base Terraria or tModLoader issue
+
+
+### v2.2
+* Added auto-roller function to Extensions UI
+* Hide crafting window when any mod UI is displayed
+* Adjusted and fixed incorrect flat damage scaling in upgrade
+  * From 0.75 to 0.5 in Normal
+  * From 0.1 to 1 in Expert
+
 ### v2.1
 * Reworked cross-mod compatibility, future cross-mod implementations with custom rarities should be a little easier to implement
 * Fixed mod crash when Calamity is present
