@@ -39,8 +39,8 @@ Extensions:
 * Everyone in my Discord server for constant feedback and suggestions <3
 * Terraria Community Forum members
   * [SirUmnei](https://forums.terraria.org/index.php?members/14421/) for the rarity-based upgrade and catalyst ideas
+  * [Sumenora](https://forums.terraria.org/index.php?members/25326/) for testing my mod, especially the early versions
   * [NKSHV](https://forums.terraria.org/index.php?members/98192/) for the speed upgrade idea
   * [Joe Dolca](https://forums.terraria.org/index.php?members/400/) for the expert scaling idea
   * [jopojelly](https://forums.terraria.org/index.php?members/37401/) for extracting my code when I lost it after reformatting my computer
-  * [Sumenora](https://forums.terraria.org/index.php?members/25326/) for testing my mod as soon as new versions come out
 * [PADS](https://www.facebook.com/pixelandartdeliveryservice/), my personal friend, for the new jewel sprites
