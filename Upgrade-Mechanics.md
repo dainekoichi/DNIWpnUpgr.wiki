@@ -1,11 +1,9 @@
 ## Upgrade Basics
 To start upgrading your equipment, you will need the following:
 * Magnificite (crafted from Jewel of Magnification)
-* Reliquary Manibus
-* Any anvil
+* Ethereal Shrine
 
-Once you have these, hold the Manibus in your hotbar, and right click on the anvil.
-An interface below your inventory will appear:
+You may interact with the Shrine to make interface below your inventory appear:
 
 ![](https://i.imgur.com/EkRf7H6.png)
 * **Green Slot:** Equipment
@@ -84,9 +82,9 @@ Each Limit Break will increase your upgrade cap by 5, up to 3 times.
 With Max Limit Break, your equipment can be upgraded up to +25!
 
 ## EX Upgrading
-EX Upgrading is the final upgrade mechanic.
+EX Upgrading is the one of the last upgrade mechanics for equipment.
 
-Bosses will have a very low chance of dropping a Dull EX Stone. Craft this into a usable EX Stone to be able to EX Upgrade your weapon.
+Bosses will have a low chance of dropping a Dull EX Stone. Craft this into a usable EX Stone to be able to EX Upgrade your weapon.
 
 However, EX Upgrade requires the following:
 * Max Limit Break
@@ -94,6 +92,27 @@ However, EX Upgrade requires the following:
 * Energized
 
 Once an item has been upgraded to EX level, it will have **EX** in the end of its name instead of **+n**. Any tooltip indicators for limit breaks and energize will not show up anymore. EX weapons will have significant boost in damage, while EX armor will have an extra [Extension Slot](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Extensions#extension-basics).
+
+## Ranks
+As for 3.0, equipment can now have ranks, displayed beside the item's level. In exchange for resetting all upgrades and a Stellar Stone, equipment can rank up once, with the requirement that the equip is EX. The following bonuses are given for each rank:
+
+* Weapons
+  * Rank C: 20% Final Damage
+  * Rank B: 20% Critical Damage
+  * Rank A: 30% Final and Critical Damage
+  * **Total: 50% Final and Critical Damage**
+* Armor
+  * Rank C: 5% Damage Reduction
+  * Rank B: 5% Critical Chance
+  * Rank A: 5% Damage Reduction and Critical Chance
+  * **Total: 10% Damage Reduction and Critical Chance**
+ 
+## Inheritance
+As of v3.0, upgrades and extensions can now be transferred from one equipment to another! There are two types of inheritance:
+* Via Crafting: When new equipment is crafted using other equipment that contain upgrades, the resulting equipment will completely inherit the highest upgrades from all the other equipment. It will use the highest values from each equipment consumed.
+* Via the Shrine: You may directly inherit an equipment by putting it in the Jewel slot of the Upgrade interface. There are caveats to this process:
+  * EX and Energize do not get inherited
+  * Ranks and Levels have a chance to fall off when inheriting to a higher rarity; the higher the tier difference, the lower the success rate per rank and level.
 
 ## Auto-Upgrade
 As of v1.8, the Upgrade interface can now do multiple attempts in 1 press!
