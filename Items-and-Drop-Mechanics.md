@@ -10,7 +10,7 @@
 * Used to [Upgrade](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#upgrade-basics) equipment.
 
 ### ~~Reliquary Manibus~~
-* Item is now outdated. See Ethereal Shrine below.
+* As of 3.0, this item is now outdated. See Ethereal Shrine below.
 
 ### Ethereal Shrine
 * Crafted from Jewel of Magnification and other materials.
