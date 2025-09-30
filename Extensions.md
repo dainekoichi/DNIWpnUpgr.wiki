@@ -10,7 +10,7 @@ These are Extensite-infused mobs that drop Extensite when killed.
 
 You use these to add Extensions to your equipment.
 
-To open the Extension interface, hold your toggle button (LeftAlt by default) then do the usual with your Reliquary Manibus. Once open you will see a familiar interface below your inventory:
+To open the Extension interface, hold your toggle button (LeftAlt by default) then access the Ethereal Shrine. Once open you will see a familiar interface below your inventory:
 
 ![](https://i.imgur.com/QnBb1cd.png)
 
