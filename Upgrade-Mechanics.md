@@ -93,6 +93,8 @@ However, EX Upgrade requires the following:
 
 Once an item has been upgraded to EX level, it will have **EX** in the end of its name instead of **+n**. Any tooltip indicators for limit breaks and energize will not show up anymore. EX weapons will have significant boost in damage, while EX armor will have an extra [Extension Slot](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Extensions#extension-basics).
 
+An important thing to note is that EX equipment **cannot be used to [Inherit](#Inheritance) to another equipment!**
+
 ## Ranks
 As for 3.0, equipment can now have ranks, displayed beside the item's level. In exchange for resetting all upgrades and a Stellar Stone, equipment can rank up once, with the requirement that the equip is EX. The following bonuses are given for each rank:
 
@@ -108,10 +110,11 @@ As for 3.0, equipment can now have ranks, displayed beside the item's level. In 
   * **Total: 10% Damage Reduction and Critical Chance**
  
 ## Inheritance
-As of v3.0, upgrades and extensions can now be transferred from one equipment to another! There are two types of inheritance:
+As of v3.0, upgrades can now be transferred from one equipment to another! There are two types of inheritance:
 * Via Crafting: When new equipment is crafted using other equipment that contain upgrades, the resulting equipment will completely inherit the highest upgrades from all the other equipment. It will use the highest values from each equipment consumed.
 * Via the Shrine: You may directly inherit an equipment by putting it in the Jewel slot of the Upgrade interface. There are caveats to this process:
-  * EX and Energize do not get inherited
+  * EX equipment are considered "sealed" and thus cannot be used for inheritance!
+  * Energize does not get inherited.
   * Ranks and Levels have a chance to fall off when inheriting to a higher rarity; the higher the tier difference, the lower the success rate per rank and level.
 
 ## Auto-Upgrade
