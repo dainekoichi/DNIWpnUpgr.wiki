@@ -2,25 +2,26 @@
 
 ## Items
 ### Jewel of Magnification
-* 4% of being dropped by all enemies, but drop rate scales higher at specific conditions:
-  * x1.5 in Expert mode
-  * x1.5 in Hard mode
-* Used to craft Magnificite, the Reliquary Manibus, and most of other items.
+* Dropped by all enemies with a low chance.
+* Used to craft Magnificite, the Ethereal Shrine, and some other items.
 
 ### Magnificite
 * Crafted from Jewel of Magnification and respective tier materials.
-* Used to [upgrade](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#upgrade-basics) equipment.
+* Used to [Upgrade](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#upgrade-basics) equipment.
 
-### Reliquary Manibus
+### ~~Reliquary Manibus~~
+* Item is now outdated. See Ethereal Shrine below.
+
+### Ethereal Shrine
 * Crafted from Jewel of Magnification and other materials.
-* Used to open upgrade and extension interface using any anvil.
+* Placeable that can be used to access the Upgrade interface.
 
 ### Catalysts
 * Crafted with gems, souls and respective biome materials.
 * See [Catalysts](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#catalysts) section for more information.
 
 ### Energy Rune
-* 2% of being dropped by all enemies.
+* Dropped by all enemies with a low chance.
 * Used to [Energize](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#energizing) equipment.
 
 ### Refining Stone
@@ -37,14 +38,18 @@
 
 ### EX Stone
 * Crafted from Dull EX Stones.
-* Used to [EX Upgrade](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#ex-upgrading) weapons.
+* Used to [EX Upgrade](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#ex-upgrading) equipment.
+
+### Stellar Stone
+* Dropped from enemies during a Martian invasion.
+* Used to [Rank Up](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#ranks) equipment.
 
 ### Extensite
 * **ALWAYS** dropped by Extensite-infused enemies.
 * Used to apply [Extensions](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Extensions#extension-basics) to equipment.
 
 ## Boss Drops
-Bosses will drop the following:
-* Multiple Jewels of Magnification (higher drop rate than normal enemies)
-* Multiple Energy Runes (still same drop rate)
-* EX Stone (1.5% in Normal, 3% in Expert)
+Bosses may drop the following:
+* Multiple Jewels of Magnification
+* Multiple Energy Runes
+* EX Stone
