@@ -25,9 +25,9 @@ With this, you can now proceed with the upgrade.
 ## Upgrade Success Rates Calculation and Failures
 Success rate by default is always **100%**.
 
-However, attempting to upgrade to +6 or higher, the success rate gets lowered by a small amount.
+However, attempting to upgrade to +6 or higher, the success rate gets lowered by a small amount per level.
 
-If the upgrade attempt fails, your equipment gets downgraded by 1. However, if your weapon is +7 or higher, it has a small chance to be downgraded by 2.
+If the upgrade attempt fails, your equipment gets downgraded by 1.
 
 To increase success rates, you can do the following:
 * Use higher tier Magnificite. These provide a fixed increase for each rarity level the Magnificite is higher than the equipment.
@@ -39,7 +39,7 @@ Below are reference values for the increase of each equipment.
 | Bonus                      | Normal | Expert |
 |----------------------------|--------|--------|
 | Weapon Damage (Flat)       | 2.5%   | 3%     |
-| Weapon Damage (Percent)    | 0.7    | 1      |
+| Weapon Damage (Percent)    | 0.5    | 1      |
 | Weapon Speed (caps at +10) | 1.5%   | 2%     |
 | Armor Defense (Flat)       | 0.5    | 0.7    |
 | Armor Defense (Percent)    | 1%     | 2%     |
@@ -47,7 +47,7 @@ Below are reference values for the increase of each equipment.
 ## Catalysts
 Upgrade catalysts help upgrades in a different manner. They can either increase or decrease your success rate with matching trade-offs.
 
-To note, catalysts are only consumed when the upgrade fails!
+To note, catalysts have a chance to be consumed when the upgrade fails!
 
 Here are the effects of each catalysts:
 * **Ease Catalyst:** Allows usage of Magnificite one rarity lower than the original
@@ -72,7 +72,7 @@ Once an item is Energized, it's percentage bonus will gain a multiplicative bonu
 
 For example:
 * A weapon is currently **+10** and gets Energized.
-* The new percent damage increase in a normal world will be ((2.5 * 10) * 1.4) = 35% increase instead of the normal 25%.
+* The new percent damage increase in a normal world will be ((2.5 * 10) * 1.4) -> 25 * 1.4 -> 35% increase instead of the normal 25%.
 
 ## Limit Breaking
 Resplendite, when inserted in the yellow slot of the upgrade interface, will you to increase the upgrade cap of your equipment.
