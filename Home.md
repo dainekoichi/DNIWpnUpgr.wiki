@@ -21,13 +21,10 @@ Extensions:
 # Mod Compatibility
 * Calamity: _Added mod compatibility_
 * Thorium: _Added mod compatibility_
-* Elements Awoken: _Compatible but with issues_
 * Any of the Max Stack Plus mods: _Incompatible if equip max stacks are adjusted_
 
 # Known Issues
-* Last Prism does not apply upgraded damage; it could be either a base Terraria or a tModLoader issue, still investigating.
-* Elements Awoken mod:
-  * Cosmilite(Calamity) and Primordial(Thorium) Magnificite aren't working properly due to the other mod possibly decreasing the rarity of items that have a base rarity of 13.
+* None so far
 
 # Mod Guides
 * [Items and Drop Mechanics](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Items-and-Drop-Mechanics)
