@@ -9,10 +9,7 @@
 * Crafted from Jewel of Magnification and respective tier materials.
 * Used to [Upgrade](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#upgrade-basics) equipment.
 
-### ~~Reliquary Manibus~~
-* As of 3.0, this item is now outdated. See Ethereal Shrine below.
-
-### Ethereal Shrine
+### ~~Reliquary Manibus~~ Ethereal Shrine
 * Crafted from Jewel of Magnification and other materials.
 * Placeable that can be used to access the Upgrade interface.
 
