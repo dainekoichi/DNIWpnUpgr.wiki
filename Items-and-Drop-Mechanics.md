@@ -1,16 +1,16 @@
 > **NOTE: This page will NOT contain any crafting recipes. Consult your favorite recipe mod or your local Guide for those!**
 
 ## Items
-### Jewel of Magnification
+### Shard of Magnificence
 * Dropped by all enemies with a low chance.
 * Used to craft Magnificite, the Ethereal Shrine, and some other items.
 
 ### Magnificite
-* Crafted from Jewel of Magnification and respective tier materials.
+* Crafted from Shard of Magnificence and respective tier materials.
 * Used to [Upgrade](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#upgrade-basics) equipment.
 
 ### ~~Reliquary Manibus~~ Ethereal Shrine
-* Crafted from Jewel of Magnification and other materials.
+* Crafted from Shard of Magnificence and other materials.
 * Placeable that can be used to access the Upgrade interface.
 
 ### Catalysts
@@ -21,19 +21,18 @@
 * Dropped by all enemies with a low chance.
 * Used to [Energize](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#energizing) equipment.
 
-### Refining Stone
-* Drops from [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) at a 5% chance instead of the regular drop.
-* Used to craft Jewel of Magnificence and EX Stones.
+### Frozen Starlight
+* Drops from [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) at a certain chance instead of the regular drop.
+* Used to craft Resplendite and Gem of Radiance.
 
 ### Resplendite
-* Crafted from Refining Stones and Jewels of Magnification.
 * Used to [Limit Break](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#limit-breaking) equipment.
 
-### Dull EX Stone
+### Dull Gem
 * Low chance of being dropped by bosses.
 * Unusable by itself.
 
-### EX Stone
+### Gem of Radiance
 * Crafted from Dull EX Stones.
 * Used to [EX Upgrade](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Upgrade-Mechanics#ex-upgrading) equipment.
 
@@ -49,4 +48,4 @@
 Bosses may drop the following:
 * Multiple Jewels of Magnification
 * Multiple Energy Runes
-* EX Stone
+* Dull Gem
