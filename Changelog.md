@@ -22,7 +22,7 @@
 * Tweaked Infused mob spawning, should be less buggy with Vanilla bosses at least
 * New sprites!
 
-## v2.4
+### v2.4
 * Migrated to tML v2025.7.3.0 - 1.4.4.9
 * Fixed auto-roll calculation
 * Fixed infused mob desync in multiplayer
