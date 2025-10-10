@@ -1,3 +1,40 @@
+### 3.0 - Do It All Over Again!
+* Upgrade system changes:
+  * The basic upgrade system now uses tiers (still based on rarities)
+    * This ensures that modded rarities do not clash with each other
+    * Mod has built-in Calls for cross-mod compatibility ie. adding their own mod rarities into Equipment Upgrade's Tiers
+    * Equipment and Magnificite tiers are shown in the tooltip (configurable)
+  * New mechanics:
+    * Ranks - Equipment can now rank up three times in exchange for resetting the upgrades
+    * Inheritance - Move upgrades from one item to another
+    * Removed double downgrade mechanic
+* UI tweaks and fixes:
+  * Can now Shift-Click items into and out of the UI
+  * Item tooltips are now displayed again while in the UI slots
+* Configs:
+  * New server configs to enable/disable some base upgrade effects
+  * Adjusted drop mechanics to be simpler to configure
+* Item changes:
+  * The Reliquary Manibus is now replaced with the Ethereal Shrine
+  * Most items now stack up to 9999
+  * Modified rarities of some of the materials
+  * Updated sprites for most of the items (thanks PADS)
+* Tweaked Infused mob spawning, should be less buggy with Vanilla bosses at least
+* New sprites!
+
+## v2.4
+* Migrated to tML v2025.7.3.0 - 1.4.4.9
+* Fixed auto-roll calculation
+* Fixed infused mob desync in multiplayer
+* Fixed the REALLY buggy speed upgrades
+* Server-side configs (success percentages and drops)
+  * Drop rates and upgrade rates can now be adjusted
+* Armor Extension - Sentry Slot
+* Thorium Armor Extensions
+  * Bard stats (Symphony Damage/Crit, Empowerment Duration, Max Inspiration)
+  * Healer stats (Radiant Damage/Crit, Additional Healing)
+* Mod icon update!
+
 ### v2.3
 * Migrated to tML v2023.6.25.32 - 1.4.4.9
 * Localization overhaul (due to tModLoader update)
@@ -9,7 +46,6 @@
   * Health increase: From 100% -> To 50%
 * Disabled upgrading of Last Prism (for now, to prevent wasting upgrade materials on it)
   * This is due to the Last Prism having its own damage calculation, either base Terraria or tModLoader issue
-
 
 ### v2.2
 * Added auto-roller function to Extensions UI
