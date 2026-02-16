@@ -1,4 +1,8 @@
-### 3.0 - Do It All Over Again!
+### v3.1
+* Updated to tModLoader v2025.12.3.0
+* Updated Calamity Compat due to other mod's rarity changes
+
+### v3.0 - Do It All Over Again!
 * Upgrade system changes:
   * The basic upgrade system now uses tiers (still based on rarities)
     * This ensures that modded rarities do not clash with each other
